@@ -25,11 +25,15 @@
     "prepublishOnly": "npm run build"
   },
   "keywords": ["stacks", "blockchain", "bitcoin", "buildr", "stx", "rewards", "sdk", "clarity"],
-  "author": "Buildr",
+  "author": "Deborah Olaboye",
   "license": "MIT",
+  "homepage": "https://github.com/DeborahOlaboye/buildr-sdk#readme",
+  "bugs": {
+    "url": "https://github.com/DeborahOlaboye/buildr-sdk/issues"
+  },
   "repository": {
     "type": "git",
-    "url": "https://github.com/DeborahOlaboye/buildr-sdk"
+    "url": "git+https://github.com/DeborahOlaboye/buildr-sdk.git"
   },
   "dependencies": {
     "@stacks/transactions": "^6.12.0"
