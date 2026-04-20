@@ -1,0 +1,45 @@
+{
+  "name": "buildr-sdk",
+  "version": "0.1.0",
+  "description": "TypeScript SDK for interacting with Buildr contracts on the Stacks blockchain",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": ["stacks", "blockchain", "bitcoin", "buildr", "stx", "rewards", "sdk", "clarity"],
+  "author": "Buildr",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DeborahOlaboye/buildr-sdk"
+  },
+  "dependencies": {
+    "@stacks/transactions": "^6.12.0"
+  },
+  "devDependencies": {
+    "@typescript-eslint/eslint-plugin": "^7.0.0",
+    "@typescript-eslint/parser": "^7.0.0",
+    "eslint": "^8.57.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.4.5",
+    "vitest": "^1.6.0"
+  }
+}
